@@ -14,4 +14,4 @@ Use Node.js 22.12 or newer and npm. Run `npm install`, then `npm run build`. The
 
 ## Publish
 
-Serve the root `index.html` as a static page. It needs no server-side code or login.
+Serve `index.html`, `favicon.svg`, and `favicon.ico` together at the site root. On Vercel, enable Web Analytics before deploying so the page view tracker can load.
