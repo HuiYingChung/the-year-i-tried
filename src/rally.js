@@ -12,6 +12,11 @@ function mountRally(root) {
   <style>
     .rly{--court:#104944;--coal:#162b2b;--fine:#69432140;--chalk:#fff5dd;display:grid;grid-template-columns:minmax(0,1.36fr) minmax(346px,1fr);gap:clamp(26px,4vw,70px);align-items:center;font:16px/1.45 Arial,sans-serif;color:var(--ink)}
     .rly>*{min-width:0}
+    .rly .rly-link{position:relative;display:block;container-type:inline-size;text-decoration:none;border-radius:5px}
+    .rly .rly-link:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+    .rly .rly-link span{position:absolute;left:5.9%;top:69.6%;height:20%;max-height:48px;display:inline-flex;align-items:center;gap:.56em;padding:0 1em;background:var(--chalk);color:var(--court);border-radius:30px;font:600 14px/1 Arial,sans-serif;font-size:clamp(12px,2.65cqi,18px);white-space:nowrap}
+    .rly .rly-link span svg{width:1em;height:1em}
+    .rly .rly-link:is(:hover,:focus-visible) span{background:#f6cd76}
     .rly .rly-art{display:block;width:100%;height:auto;border-radius:5px;background:#0b4945}
     .rly .rly-trajectory{animation:rlyTrail 1.6s cubic-bezier(.22,.61,.36,1) 1}
     @keyframes rlyTrail{from{stroke-dashoffset:225}to{stroke-dashoffset:0}}
@@ -77,6 +82,7 @@ function mountRally(root) {
   </style>
   <div class="rly">
     <div>
+      <a class="rly-link" href="https://badminton-rally-note.vercel.app/calendar" target="_blank" rel="noopener noreferrer" aria-label="Try RallyNote, the badminton journal (opens in a new tab)">
       <svg viewBox="0 0 680 258" aria-hidden="true" class="rly-art">
         <defs>
           <pattern id="rly-woven" width="10" height="10" patternUnits="userSpaceOnUse">
@@ -120,11 +126,13 @@ function mountRally(root) {
           <path d="M-13 12Q0 16 13 12V19Q0 23-13 19Z" fill="#b9321b" stroke="#692616" stroke-width=".85"/>
           <path d="M-9 21Q-4 34 7 29" stroke="#ce965b" fill="none" stroke-width="2"/>
         </g>
-        <use href="#rly-star" x="56" y="69"/><use href="#rly-star" x="310" y="190"/><use href="#rly-star" x="632" y="47"/>
-        <text x="35" y="150" font-size="68" font-family="Georgia,serif" font-style="italic" letter-spacing="-3" fill="#ffefd1">RallyNote</text>
-        <text x="41" y="181" font-size="14" font-family="Arial,sans-serif" font-weight="600" letter-spacing="2.6" fill="#f6dc95">BADMINTON JOURNAL</text>
+        <use href="#rly-star" x="39" y="55"/><use href="#rly-star" x="310" y="190"/><use href="#rly-star" x="632" y="47"/>
+        <text x="35" y="128" font-size="68" font-family="Georgia,serif" font-style="italic" letter-spacing="-3" fill="#ffefd1">RallyNote</text>
+        <text x="41" y="159" font-size="14" font-family="Arial,sans-serif" font-weight="600" letter-spacing="2.6" fill="#f6dc95">BADMINTON JOURNAL</text>
         <rect width="680" height="258" fill="url(#rly-print)" pointer-events="none"/>
       </svg>
+      <span>Try RallyNote <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></span>
+      </a>
       <div class="rly-stat"><strong aria-label="Two out of two">2<span>/</span>2</strong><p>Both testers wrote a note before finding out they couldn’t save it.</p></div>
       <div class="rly-row" role="group" aria-label="Explore the design process">
         ${steps.map(([s],i)=>'<button type="button" aria-pressed="'+(i===3)+'"><span>0'+(i+1)+'</span>'+s+'</button>').join('')}
