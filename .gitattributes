@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+# Preserve exact embedded line endings during a rebuild.
+src/app.js -text
+/index.html -text

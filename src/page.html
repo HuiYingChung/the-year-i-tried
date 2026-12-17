@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#faf2e3">
+<title>The Year I Tried — 2026 in One Character</title>
+<meta name="description" content="In 2014 I introduced a Chinese character on TV. Twelve years later, it introduced me. A one-minute illustrated film and a keepsake for your own year.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Ccircle cx='25' cy='25' r='24' fill='%23bb3521'/%3E%3Cpath fill='%23fff4dc' d='M17 12V38L39 25Z'/%3E%3C/svg%3E">
+<style>/*CSS*/</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="flower" viewBox="0 0 50 50"><g fill="currentColor"><path id="petal" d="M25 22C24 18 13 8 20 3Q25 -1 30 3C37 9 26 18 25 22"/><use href="#petal" transform="rotate(72 25 25)"/><use href="#petal" transform="rotate(144 25 25)"/><use href="#petal" transform="rotate(216 25 25)"/><use href="#petal" transform="rotate(288 25 25)"/><circle cx="25" cy="25" r="3"/></g></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M5 4Q5 2 7 3L21 11Q23 12 21 13L7 21Q5 22 5 20Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+<symbol id="off" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 10l5 5m-5 0 5-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="on" viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8q4 4 0 8M19 5q7 7 0 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="post" viewBox="0 0 24 24"><g stroke="currentColor" fill="none" stroke-linejoin="round" stroke-width="1.6"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="m2 6 10 7 10-7"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</defs></svg>
+<img hidden id="sheet" src="PANELS" alt="">
+<img hidden id="printSheet" src="CARDART" alt="">
+<img hidden id="spotSheet" src="STAMPART" alt="">
+<header class="container">
+ <div class="brand"><svg aria-hidden="true"><use href="#flower"/></svg><span>Huiying Chung</span><i></i><small>2026 Year in Review</small></div>
+ <nav><a href="#chapters">Chapters</a><button class="make" data-card><svg aria-hidden="true"><use href="#post"/></svg>Make a keepsake</button></nav>
+</header>
+<main>
+ <section class="hero container" aria-label="The Year I Tried">
+  <div class="art"><img src="ARTWORK" alt="An illustrated host on a red TV. A dragon rises above the antenna, trailing a red ribbon over Taipei." id="cover"></div>
+  <div class="copy">
+   <div class="mark"><canvas id="glyph" width="600" height="600" aria-label="試 — to try" role="img"></canvas><span><b>TO</b><b>TRY</b></span></div>
+   <h1>The Year I <em>Tried</em></h1>
+   <p>Twelve years ago, I introduced a Chinese character on TV.<br> In 2026, it introduced me.</p>
+   <div class="launch"><button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play film<i></i><span>01:00</span></button><button class="volume sound"><svg><use href="#on"/></svg><span>Sound on</span></button></div>
+  </div>
+ </section>
+ <section class="container chapters" id="chapters">
+ <div class="sectionline"><h2>Explore the chapters</h2><i></i><small>Six interactive stories</small></div>
+ <div id="list"></div>
+ </section>
+ <section class="container backdrop">
+ <div class="note"><small>Behind the film</small><h2>One character, <em>two meanings.</em></h2>
+ <p>In 2014, I hosted a TV segment in Taiwan about the stories behind Chinese characters. One day I introduced <span lang="zh-Hant">試</span> through the history of imperial exams. I knew it as a word for a test.</p>
+ <p>In June 2026, with six months left at Arizona State University, I wondered if I could justify all those hours on hackathons. I was already building a soccer guide on my own, learning to use AI tools as I went.</p>
+ <p>Somewhere between my first prototype and my last semester, I found my favorite meaning of <span lang="zh-Hant">試</span>. To try.</p></div>
+ <div class="postcard"><div class="mini" aria-hidden="true"><span>2026</span><canvas width="400" height="400"></canvas><i>To try</i></div><div><h3>What word tells<br>your story?</h3><button data-card>Make a keepsake <svg><use href="#arrow"/></svg></button></div></div>
+ </section>
+</main>
+<footer class="container"><span>Story and direction by Huiying Chung</span><svg><use href="#flower"/></svg><span>Illustrated and built with AI</span></footer>
+<dialog id="cinema" aria-labelledby="movietitle">
+ <div id="theatre"><div class="bar"><div><svg><use href="#flower"/></svg><span id="movietitle">The Year I Tried</span></div><button id="expand" aria-haspopup="dialog">Story notes <span>＋</span></button><button id="exit" aria-label="Close film" autofocus><svg><use href="#close"/></svg></button></div>
+ <div class="screen"><canvas id="film" width="1600" height="900" role="img" aria-label="A one-minute illustrated film"></canvas><div id="spoken" class="sr" aria-live="polite"></div>
+ <div class="ending" hidden><button id="again" class="primary"><svg><use href="#play"/></svg>Replay</button><button data-card>Make a keepsake <svg><use href="#arrow"/></svg></button></div>
+ </div>
+ <div class="transport"><div class="scale"><div id="dots"></div><input id="seek" aria-label="Film position" type="range" min="0" max="60" step="0.1" value="0"></div>
+ <div class="row"><button id="toggle" aria-label="Pause"><svg><use href="#pause"/></svg></button><time id="timer">00:00 / 01:00</time><span id="sceneLabel"></span>
+ <button id="prev" aria-label="Previous chapter"><svg style="transform:rotate(180deg)"><use href="#arrow"/></svg></button><button id="next" aria-label="Next chapter"><svg><use href="#arrow"/></svg></button><button class="volume"><svg><use href="#on"/></svg></button>
+ <button id="full" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></button>
+ </div></div></div>
+</dialog>
+<dialog id="notes" aria-labelledby="ntitle">
+ <div class="nhead"><small id="nindex"></small><button id="nclose" aria-label="Close story notes"><svg><use href="#close"/></svg></button></div>
+ <div aria-live="polite"><h2 id="ntitle"></h2><p id="nbody"></p></div>
+ <div class="nfoot"><button id="returnfilm"><svg><use href="#play"/></svg>Back to film</button><button id="nnext">Next note <svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<dialog id="book" aria-labelledby="story-title">
+ <div class="story-top"><div class="story-width">
+ <button id="story-home"><svg aria-hidden="true"><use href="#flower"/></svg><span>All chapters</span></button>
+ <div id="story-tabs" role="group" aria-label="Choose a chapter"></div>
+ <button id="story-close" aria-label="Close chapter"><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div></div>
+ <div class="story-width">
+  <div class="story-heading">
+   <small id="story-kicker"></small>
+   <h2 id="story-title" tabindex="-1"></h2>
+   <p id="story-lead"></p>
+  </div>
+  <div class="story-content"></div>
+  <div class="story-bottom"><button id="book-prev"></button><button id="book-next"></button></div>
+ </div>
+</dialog>
+<script>/*JS*/</script></body></html>
