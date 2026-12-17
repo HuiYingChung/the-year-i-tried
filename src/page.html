@@ -33,7 +33,11 @@
    <div class="mark"><canvas id="glyph" width="600" height="600" aria-label="試 — to try" role="img"></canvas><span><b>TO</b><b>TRY</b></span></div>
    <h1>The Year I <em>Tried</em></h1>
    <p>Twelve years ago, I introduced a Chinese character on TV.<br> In 2026, it introduced me.</p>
-   <div class="launch"><button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play film<i></i><span>01:00</span></button><button class="volume sound"><svg><use href="#on"/></svg><span>Sound on</span></button></div>
+   <div class="launch">
+    <button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play film<i></i><span>01:00</span></button>
+    <button type="button" id="history-open" aria-haspopup="dialog" aria-controls="history" aria-label="Meet 試 — meaning and history"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Meet <i lang="zh-Hant" class="stamp-letter">試</i></button>
+    <button class="volume sound"><svg><use href="#on"/></svg><span>Sound on</span></button>
+   </div>
   </div>
  </section>
  <section class="container chapters" id="chapters">
@@ -49,6 +53,35 @@
  </section>
 </main>
 <footer class="container"><span>Story and direction by Huiying Chung</span><svg><use href="#flower"/></svg><span>Illustrated and built with AI</span></footer>
+<dialog id="history" aria-labelledby="history-title">
+ <div class="history-top">
+  <h2 id="history-title"><svg aria-hidden="true"><use href="#flower"/></svg>A character introduces itself</h2>
+  <button type="button" aria-label="Close character history" id="history-close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="history-body">
+  <div class="history-plate">
+   <div class="history-grid"><canvas width="620" height="620" id="history-glyph" role="img"></canvas></div>
+  </div>
+  <div class="history-copy">
+   <div aria-live="polite" aria-atomic="true">
+    <small id="history-era"></small>
+    <h3 id="history-name"></h3>
+    <p id="history-description"></p>
+   </div>
+   <div id="history-parts" role="group" aria-label="Examine the small seal components" hidden>
+    <button type="button" data-part="0">Both</button>
+    <button type="button" data-part="1">Meaning</button>
+    <button type="button" data-part="2">Sound</button>
+   </div>
+   <div id="history-references"></div>
+  </div>
+ </div>
+ <div class="history-controls">
+  <button id="history-back" type="button" aria-label="Previous character form"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  <div id="history-stops" role="group" aria-label="Choose a character form"></div>
+  <button id="history-next" type="button" aria-label="Next character form"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+ </div>
+</dialog>
 <dialog id="cinema" aria-labelledby="movietitle">
  <div id="theatre"><div class="bar"><div><svg><use href="#flower"/></svg><span id="movietitle">The Year I Tried</span></div><button id="expand" aria-haspopup="dialog">Story notes <span>＋</span></button><button id="exit" aria-label="Close film" autofocus><svg><use href="#close"/></svg></button></div>
  <div class="screen"><canvas id="film" width="1600" height="900" role="img" aria-label="A one-minute illustrated film"></canvas><div id="spoken" class="sr" aria-live="polite"></div>

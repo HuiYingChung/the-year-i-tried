@@ -237,6 +237,109 @@ footer.container{border-top:1px solid var(--rule);justify-content:space-between;
  .award-links a,.award-links button{font-size:13px}
  .learn-map button{font-size:12px}.path-label{font-size:11px}
 }
+
+/* Keep the film and the word story independent. */
+.launch{gap:clamp(12px,1.1vw,18px)}
+#history-open{height:56px;border-radius:60px;font-size:16px;font-weight:600;justify-content:center;gap:9px;padding:0 20px;border:1px solid #28443f99;background:#fcf4e5bf}
+#history-open:hover{color:var(--red);border-color:var(--red);background:#fff9ec}
+#history-open svg{width:19px;height:19px}
+.stamp-letter{display:inline-block;font-style:normal;height:1.23em;width:1.23em;margin-left:-.23em;vertical-align:middle}
+.stamp-letter img{width:100%;height:100%;display:block}
+@media(max-width:1250px){
+ .hero .launch{gap:11px}
+ #history-open{font-size:15px;padding:0 17px}
+ .launch .sound span{display:none}.launch .sound{justify-content:center;width:35px}
+}
+@media(max-width:1000px){#history-open{height:50px}}
+@media(min-width:761px) and (max-width:895px){
+ .hero .launch{gap:8px}.hero #start{gap:8px;padding:0 17px}
+ .hero #start span,.hero #start i{display:none}#history-open{padding:0 14px}
+}
+@media(max-width:760px){
+ .hero .launch{gap:10px}
+ #history-open{padding:0 16px}
+}
+@media(max-width:448px){
+ .hero .launch{gap:9px}
+ .hero #start{padding:0 17px;gap:9px}
+ .hero #start span,.hero #start i{display:none}
+ .launch .sound{width:33px}
+}
+@media(max-width:365px){
+ .hero .launch{gap:6px}.hero #start,#history-open{padding:0 13px;gap:7px;font-size:14px;height:46px}
+ .launch .sound{width:30px}
+}
+#history{margin:auto;border:1px solid #ae976e;border-radius:12px;background:var(--paper);color:var(--ink);padding:0 clamp(20px,3vw,41px);width:min(92vw,880px);max-width:none;max-height:93vh;max-height:93dvh;overscroll-behavior:contain;box-shadow:0 18px 110px #06171363}
+#history::backdrop{background:#061e20b8}
+.history-top,.history-controls,#history-title,.history-body,#history-stops,#history-parts{display:flex;align-items:center}
+.history-top,.history-controls{justify-content:space-between;padding:18px 0;gap:12px}
+.history-top{border-bottom:1px solid var(--rule)}
+#history-title{gap:11px;font:400 clamp(23px,2.8vw,34px)/1.1 var(--serif);letter-spacing:-.044em;text-wrap:balance}
+#history-title svg{width:25px;height:25px;color:var(--red)}
+#history-close,#history-back,#history-next{height:43px;width:43px;flex:none;border:1px solid #82684773;border-radius:50%;justify-content:center}
+#history-close:hover,#history-back:hover,#history-next:hover{color:#fff;background:#193f3b;border-color:#193f3b}
+#history-back svg{transform:rotate(180deg)}
+#history-next{color:var(--paper);background:var(--red);border-color:var(--red)}
+.history-body{gap:clamp(23px,3.4vw,57px);margin:30px 0}
+.history-plate{width:43%;flex:none;display:grid;place-items:center;aspect-ratio:1;background:radial-gradient(ellipse at 45% 40%,#fcf1cf,#f5e0b5 74%,#e8c789);border-radius:4px;isolation:isolate;position:relative;overflow:hidden;box-shadow:inset 0 0 0 1px #9e622638}
+.history-plate:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='117' height='117'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23n)' d='M0 0H117V117H0z'/%3E%3C/svg%3E")}
+.history-grid{width:88%;aspect-ratio:1;display:grid;place-items:center;border:1px solid #af4b3266;outline:1px solid #af4b323a;outline-offset:4px;position:relative}
+.history-grid:before,.history-grid:after{content:"";position:absolute;z-index:-1}
+.history-grid:before{width:100%;border-top:1px dashed #b8583d50}
+.history-grid:after{height:100%;border-left:1px dashed #b8583d50}
+#history-glyph{width:88%;height:auto}
+.history-copy{flex:1;min-width:0}
+#history-era{display:block;color:var(--red);font:700 13px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.07em}
+#history-name{font:400 clamp(31px,3.3vw,47px)/1.1 var(--serif);letter-spacing:-.054em;margin:10px 0 16px;text-wrap:balance}
+#history-description{font:normal clamp(16px,1.4vw,19px)/1.54 Arial,sans-serif;letter-spacing:-.012em;text-wrap:pretty;color:#433f35}
+#history-parts{gap:6px;margin-top:16px}
+#history-parts button{justify-content:center;font-size:14px;min-height:38px;padding:0 13px;border:1px solid #84694e70;border-radius:30px}
+#history-parts [aria-pressed="true"]{background:#173f3b;color:var(--paper);border-color:#173f3b}
+#history-references{display:flex;align-items:center;flex-wrap:wrap;gap:3px 11px;margin-top:14px}
+#history-references small{color:#595148;font:12px Arial,sans-serif;letter-spacing:0;text-transform:none}
+#history-references a{font-size:14px;text-decoration:underline;text-underline-offset:4px;color:var(--red);display:inline-flex;gap:4px;align-items:center;min-height:35px}
+#history-references a:hover{color:#163e3b}
+#history-references svg{width:15px;height:15px;transform:rotate(-45deg)}
+.history-controls{border-top:1px solid var(--rule)}
+#history-stops{flex:1;justify-content:center;gap:clamp(7px,1.38vw,18px)}
+#history-stops button{width:clamp(46px,6.6vw,63px);aspect-ratio:1;justify-content:center;position:relative;border:1px solid transparent;border-radius:6px}
+#history-stops button:is(:hover,[aria-current]){border-color:#ba432981;background:#f3dfbc85}
+#history-stops button[aria-current]:after{content:"";position:absolute;left:29%;right:29%;bottom:0;border-bottom:3px solid var(--red)}
+#history-stops canvas{width:74%;height:auto}
+#history-stops svg{width:48%;height:auto;aspect-ratio:1;color:var(--red)}
+#history-trace{font-weight:600;font-size:15px;gap:7px;min-height:43px;color:var(--red)}
+#history-trace:hover{color:var(--ink)}
+@media(max-width:735px){
+ #history{width:min(94vw,500px);padding:0 19px}
+ .history-top,.history-controls{padding:13px 0;gap:6px}
+ #history-title{font-size:clamp(20px,5.4vw,25px);gap:8px}
+ #history-title svg{width:19px;height:19px}
+ .history-body{flex-direction:column;gap:19px;margin:18px 0 12px}
+ .history-plate{width:clamp(112px,min(26vh,93vh - 440px),218px)}
+ .history-copy{width:100%;text-align:center;min-height:251px;display:flex;flex-direction:column;justify-content:center}
+ #history-name{font-size:32px;margin:7px 0 11px}
+ #history-era{font-size:12px}
+ #history-description{font-size:16px;line-height:1.42;text-wrap:pretty}
+ #history-references,#history-parts{justify-content:center;margin-top:7px}
+ #history-parts{margin-top:13px}
+ #history-stops{gap:3px;min-width:0}
+ #history-stops button{width:0;min-width:0;flex:1 1 0;max-width:52px;aspect-ratio:auto;height:clamp(40px,10.7vw,52px)}
+ #history-back,#history-next,#history-close{height:38px;width:38px}
+}
+@media(max-width:365px){
+ #history{padding:0 12px}
+ #history-stops{gap:1px}#history-title svg{display:none}
+ .history-top,.history-controls{gap:4px}
+ #history-back,#history-next{width:34px;height:34px}
+ #history-description{font-size:15px}
+}
+@media(max-height:525px) and (orientation:landscape){
+ #history{width:95vw;padding:0 18px}.history-top,.history-controls{padding:7px 0}
+ .history-body{flex-direction:row;gap:18px;margin:10px 0}.history-plate{width:min(33vw,52vh)}
+ .history-copy{text-align:left;min-height:0}#history-description{font-size:14px;line-height:1.35}#history-name{font-size:25px;margin:6px 0}
+ #history-parts,#history-references{justify-content:flex-start;margin-top:5px}
+ #history-stops button{max-width:41px}
+}
 </style>
 </head>
 <body>
@@ -264,7 +367,11 @@ footer.container{border-top:1px solid var(--rule);justify-content:space-between;
    <div class="mark"><canvas id="glyph" width="600" height="600" aria-label="試 — to try" role="img"></canvas><span><b>TO</b><b>TRY</b></span></div>
    <h1>The Year I <em>Tried</em></h1>
    <p>Twelve years ago, I introduced a Chinese character on TV.<br> In 2026, it introduced me.</p>
-   <div class="launch"><button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play film<i></i><span>01:00</span></button><button class="volume sound"><svg><use href="#on"/></svg><span>Sound on</span></button></div>
+   <div class="launch">
+    <button class="primary" id="start"><svg aria-hidden="true"><use href="#play"/></svg>Play film<i></i><span>01:00</span></button>
+    <button type="button" id="history-open" aria-haspopup="dialog" aria-controls="history" aria-label="Meet 試 — meaning and history"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Meet <i lang="zh-Hant" class="stamp-letter">試</i></button>
+    <button class="volume sound"><svg><use href="#on"/></svg><span>Sound on</span></button>
+   </div>
   </div>
  </section>
  <section class="container chapters" id="chapters">
@@ -280,6 +387,35 @@ footer.container{border-top:1px solid var(--rule);justify-content:space-between;
  </section>
 </main>
 <footer class="container"><span>Story and direction by Huiying Chung</span><svg><use href="#flower"/></svg><span>Illustrated and built with AI</span></footer>
+<dialog id="history" aria-labelledby="history-title">
+ <div class="history-top">
+  <h2 id="history-title"><svg aria-hidden="true"><use href="#flower"/></svg>A character introduces itself</h2>
+  <button type="button" aria-label="Close character history" id="history-close" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div>
+ <div class="history-body">
+  <div class="history-plate">
+   <div class="history-grid"><canvas width="620" height="620" id="history-glyph" role="img"></canvas></div>
+  </div>
+  <div class="history-copy">
+   <div aria-live="polite" aria-atomic="true">
+    <small id="history-era"></small>
+    <h3 id="history-name"></h3>
+    <p id="history-description"></p>
+   </div>
+   <div id="history-parts" role="group" aria-label="Examine the small seal components" hidden>
+    <button type="button" data-part="0">Both</button>
+    <button type="button" data-part="1">Meaning</button>
+    <button type="button" data-part="2">Sound</button>
+   </div>
+   <div id="history-references"></div>
+  </div>
+ </div>
+ <div class="history-controls">
+  <button id="history-back" type="button" aria-label="Previous character form"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+  <div id="history-stops" role="group" aria-label="Choose a character form"></div>
+  <button id="history-next" type="button" aria-label="Next character form"><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+ </div>
+</dialog>
 <dialog id="cinema" aria-labelledby="movietitle">
  <div id="theatre"><div class="bar"><div><svg><use href="#flower"/></svg><span id="movietitle">The Year I Tried</span></div><button id="expand" aria-haspopup="dialog">Story notes <span>＋</span></button><button id="exit" aria-label="Close film" autofocus><svg><use href="#close"/></svg></button></div>
  <div class="screen"><canvas id="film" width="1600" height="900" role="img" aria-label="A one-minute illustrated film"></canvas><div id="spoken" class="sr" aria-live="polite"></div>
@@ -2671,4 +2807,212 @@ function mountAwards(root){
   root.firstChild.append(panel)
  })
 }
+
+;
+// The host once gave a character the microphone. Here it introduces itself.
+// Original pen studies, not facsimiles. Reference numbers follow Academia
+// Sinica's character evolution index: 言 1470, 式 3013, 試 1537.
+;(() => {
+ const byId=id=>document.getElementById(id)
+ const trigger=byId('history-open'), modal=byId('history')
+ const big=byId('history-glyph')
+ const stops=byId('history-stops'), parts=byId('history-parts')
+ const lightMotion=matchMedia('(prefers-reduced-motion: reduce)')
+ const sheet=document.createElement('canvas')
+ const side=600, ink='#172421'
+ const dictionary='https://xiaoxue.iis.sinica.edu.tw/yanbian/?char='
+ const cards=[
+   {title:'A test. To try.',era:'One character, two meanings',char:'試',
+    copy:'I’m 試. At school, you take a test. On the badminton court, you try a new serve. In Chinese, I can be part of both stories.'},
+   {title:'Oracle bone script',era:'Shang dynasty',char:'言',source:'Oracle bone · 甲499',
+    copy:'My left side begins with 言, the character for speech. Look at the little cup at the bottom. Some scholars see an open mouth.'},
+   {title:'Bronze script',era:'Early Western Zhou',char:'言',source:'Bronze vessel · 伯矩鼎',
+    copy:'Here’s 言 again, this time on a bronze vessel. Follow the line from the triangle at the top down to that familiar mouth. You’ll find it on my left side.'},
+   {title:'A clue to my sound',era:'Warring States · Chu',char:'式',source:'Bamboo manuscript · 上(1).䊷.8',
+    copy:'Meet my other half, 式. This form comes from a bamboo manuscript. In Mandarin, 式 and I sound exactly alike.'},
+   {title:'Small seal script',era:'Two parts together',char:'試',source:'Small seal forms · 說文',
+    copy:'Put the two parts together and you get me, 試. On the left, 言 hints at meaning. On the right, 式 hints at sound. Tap below to see each part.'},
+   {title:'Clerical script',era:'Eastern Han dynasty',char:'試',source:'Stone inscription · 熹平石經',
+    copy:'Here I am on a stone inscription. See how wide I’ve grown? My rounded lines have flattened, and the long stroke on the right sweeps out like a wing.'},
+   {title:'Regular script',era:'Today',char:'試',source:'Modern form and meanings',
+    copy:'This is how I look today. In 2014, Huiying introduced me on TV as “a test.” In 2026, she lived my other meaning. To try.'}
+ ]
+ // A card includes the material and the specific record. Avoid assigning an
+ // unattested oracle or bronze shape to the sound component or to 試.
+ function makePlate(draw){
+   const cv=sheet.cloneNode();cv.width=cv.height=side
+   const pen=cv.getContext('2d')
+   pen.scale(2,2);pen.lineCap='round';pen.lineJoin='round'
+   const stroke=(d,w,col=ink)=>{pen.lineWidth=w;pen.strokeStyle=col;pen.stroke(new Path2D(d))}
+   const fill=(d,col=ink)=>{pen.fillStyle=col;pen.fill(new Path2D(d))}
+   draw(stroke,fill)
+   // Dry flecks and fibers in the pigment. Nothing is fetched or animated at random.
+   pen.globalCompositeOperation='destination-out'
+   let seed=2014
+   const random=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296)
+   pen.fillStyle='#0007'
+   for(let i=0;i<5900;i++){
+     const x=random()*300,y=random()*300,s=.24+random()*.94
+     pen.fillRect(x,y,s*(i%5?1:2.3),s)
+   }
+   return cv
+ }
+ // 言, oracle bone 甲499 and the early Zhou bronze vessel 伯矩鼎.
+ const bone=makePlate((s,f)=>{
+   f('M106 32L124 24 175 20 200 24 196 35 147 31 106 39Z')
+   f('M121 30L133 29 147 127 155 220 143 224 135 130Z')
+   f('M184 26L199 24 180 79 151 128 140 133 168 74Z')
+   f('M116 119L146 149 178 122 172 141 149 164 130 151Z')
+   f('M99 189L110 201L113 244Q113 265 145 265Q184 266 184 241L185 194 197 185 196 249Q195 281 145 279Q100 278 100 251Z')
+   s('M106 221Q148 235 190 216',12)
+ })
+ const bronze=makePlate((s,f)=>{
+   f('M83 26 Q86 15 121 20 Q166 20 205 26 Q226 33 200 45 Q136 34 95 33 Q82 34 83 26Z')
+   f('M110 29 L132 32 151 71 185 33 205 34 157 90 Q148 130 151 174 L148 227 134 228 137 159 136 88Z')
+   f('M95 88Q106 95 106 116Q108 131 143 131Q186 131 190 116L196 89Q205 85 203 113Q201 146 148 146Q109 144 99 129Q90 110 95 88Z')
+   f('M101 191 Q113 185 115 218L112 245Q113 264 138 266Q175 268 174 228L179 196 Q186 170 190 209L185 249Q179 283 138 281Q95 278 97 246Z')
+   s('M108 211Q139 217 182 216',14)
+ })
+ // 式, Chu bamboo manuscript. The short upper tick and two cross strokes
+ // distinguish this example from the rounded dictionary form.
+ const chu=makePlate((s,f)=>{
+   f('M101 36Q133 58 155 114L136 99Q110 73 101 36Z')
+   f('M138 12Q160 16 162 48Q172 97 192 135L233 207Q212 198 179 148Q158 111 147 57Z')
+   f('M90 124L207 89Q226 83 222 104Q157 119 99 137Z')
+   f('M105 158Q152 138 218 126Q231 130 219 140L117 172Z')
+   f('M76 225L153 191Q170 186 172 201L102 231Q73 240 76 225Z')
+   f('M119 217L138 207L139 253L120 261Z')
+   f('M79 266L209 229Q217 223 212 207Q228 217 233 241Q175 247 110 275L74 286Q62 274 79 266Z')
+ })
+ // Two separately drawn seal components share the same writing square.
+ const speech=makePlate(s=>{
+   s('M53 30H112 M31 64H135',10)
+   s('M54 65V87 Q54 117 83 117 Q113 117 113 87 V65 M83 117V218',10)
+   s('M43 121V139Q43 173 83 173Q124 173 124 139V121',10)
+   s('M45 192V226Q45 265 84 265Q123 265 123 226V192 M46 218H122',10)
+ })
+ const sound=makePlate(s=>{
+   s('M201 21V108Q201 140 230 147Q267 151 267 190V279',10)
+   s('M201 62H235Q254 62 254 34 M144 96H274',10)
+   s('M152 181H229 M190 181V236 M148 236H229',10)
+ })
+ // 試, clerical script based on the Eastern Han Stone Classics. The broad
+ // horizontal strokes and flared terminal contrast with the pen on the home page.
+ const clerical=makePlate((s,f)=>{
+   f('M31 86 Q42 72 86 72L105 77 Q104 87 78 86 L35 94Z')
+   f('M13 114 Q62 101 103 104 L127 108 Q124 121 106 121 Q74 117 17 127Z')
+   f('M24 145 Q68 131 103 139 L108 149 Q52 149 26 158Z')
+   f('M27 175 Q56 165 103 167L112 179Q71 176 27 188Z')
+   f('M28 202 L94 195 113 200 112 244 33 255Z M46 212 L48 237 94 232 94 208Z')
+   f('M191 54Q205 42 215 57Q213 86 223 111Q242 169 280 199L294 204Q280 227 255 208Q217 170 202 106Z')
+   f('M238 69 Q244 49 254 42L266 49 252 69 Q287 53 282 79Q273 87 245 84 L147 90L137 78L196 70Z')
+   f('M140 147L216 140 221 151 187 156 190 209 215 206 226 216 214 223 129 230 132 216 171 211 168 159 147 158Z')
+ })
+ const layers=[[],[bone],[bronze],[chu],[speech,sound],[clerical],[symbols[0]]]
+ function imprint(ctx,j,part){
+   if(j===0){inkArt(ctx,0,0,300);return}
+   ctx.save()
+   layers[j].forEach((img,k)=>{
+     if(!img.complete&&img instanceof HTMLImageElement)return
+     ctx.save()
+     if(j===4){
+       if(part&&part!==k+1)ctx.globalAlpha*=.125
+     }
+     ctx.drawImage(img,0,0,300,300);ctx.restore()
+   })
+   ctx.restore()
+ }
+ function paint(canvas,j,part=0){
+   const ctx=canvas.getContext('2d'),z=canvas.width/300
+   ctx.save();ctx.scale(z,z);ctx.clearRect(0,0,300,300)
+   imprint(ctx,j,part)
+   ctx.restore()
+ }
+ const mini=symbols[0].cloneNode();mini.alt='試';byId('history-open').querySelector('i').replaceChildren(mini)
+ let current=0,part=0
+ const buttons=cards.map((entry,i)=>{
+   const b=document.createElement('button'),icon=document.createElement('canvas')
+   b.type='button';b.setAttribute('aria-label',i?i+' of 6. '+entry.char+' — '+entry.title:'Introduction. A test. To try.')
+   icon.width=icon.height=124;icon.setAttribute('aria-hidden','true')
+   if(i===0){b.innerHTML='<svg aria-hidden="true"><use href="#flower"/></svg>'}
+   else{b.append(icon);paint(icon,i)}
+   stops.append(b)
+   b.addEventListener('click',()=>show(i))
+   return b
+ })
+ if(!symbols[0].complete)symbols[0].addEventListener('load',()=>{
+   paint(buttons[6].firstElementChild,6);if(modal.open&&current===6)paint(big,6)
+ },{once:true})
+ const sectionButtons=Array.from(parts.children)
+ function choose(value){
+   part=value
+   sectionButtons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===value)))
+   paint(big,current,value)
+   big.setAttribute('aria-label',part===1?'言, the meaning component in small seal script':part===2?'式, the sound component in small seal script':cards[current].char+', '+cards[current].title)
+ }
+ sectionButtons.forEach((b,i)=>b.addEventListener('click',()=>choose(i)))
+ function source(title,url,description){
+   const a=document.createElement('a')
+   a.href=url;a.rel='noopener noreferrer';a.target='_blank'
+   a.title=description;a.setAttribute('aria-label',title+' · '+description+' (opens in a new tab)')
+   a.append(title)
+   const arrow=document.createElementNS('http://www.w3.org/2000/svg','svg')
+   arrow.setAttribute('aria-hidden','true')
+   const use=document.createElementNS(arrow.namespaceURI,'use');use.setAttribute('href','#arrow')
+   arrow.append(use);a.append(arrow);byId('history-references').append(a)
+ }
+ function show(index){
+   current=(index+cards.length)%cards.length
+   const info=cards[current]
+   byId('history-era').textContent=current?'0'+current+' / 06  ·  '+info.era:info.era
+   byId('history-name').textContent=info.title
+   byId('history-description').textContent=info.copy
+   buttons.forEach((b,j)=>j===current?b.setAttribute('aria-current','step'):b.removeAttribute('aria-current'))
+   parts.hidden=current!==4;choose(0)
+   byId('history-references').replaceChildren()
+   if(current===0){
+     const start=document.createElement('button')
+     start.id='history-trace';start.type='button'
+     start.innerHTML='Trace my history <svg aria-hidden="true"><use href="#arrow"/></svg>'
+     start.onclick=()=>{show(1);byId('history-next').focus({preventScroll:true})}
+     byId('history-references').append(start)
+   }else if(current===6){
+     source('Dictionary entry','https://dict.variants.moe.edu.tw/dictView.jsp?ID=41622&la=0','Taiwan Ministry of Education')
+   }else if(current===4){
+     const title=document.createElement('small');title.textContent='Academia Sinica'
+     byId('history-references').append(title)
+     for(let word of ['言','式','試'])source(word,dictionary+encodeURIComponent(word),'Academia Sinica · Small seal script')
+   }else{
+     source('Academia Sinica · '+info.char,dictionary+encodeURIComponent(info.char),'Academia Sinica · '+info.source)
+   }
+   if(!lightMotion.matches&&modal.open&&big.animate)big.animate([{opacity:.45,transform:'translateY(4px)'},{opacity:1,transform:'none'}],{duration:240,easing:'ease-out'})
+ }
+ trigger.addEventListener('click',()=>{
+   show(0);modal.showModal();modal.scrollTop=0
+ })
+ byId('history-close').onclick=()=>modal.close()
+ modal.addEventListener('close',()=>trigger.focus({preventScroll:true}))
+ byId('history-next').onclick=()=>show(current+1)
+ byId('history-back').onclick=()=>show(current-1)
+ modal.addEventListener('keydown',e=>{
+   if(e.ctrlKey||e.altKey||e.metaKey)return
+   const keys={ArrowRight:current+1,ArrowLeft:current-1,Home:0,End:cards.length-1}
+   if(!Object.hasOwn(keys,e.key))return
+   e.preventDefault();const tabbed=stops.contains(e.target)||parts.contains(e.target)||byId('history-references').contains(e.target)
+   show(keys[e.key]);if(tabbed)buttons[current].focus({preventScroll:true})
+ })
+ modal.addEventListener('click',e=>{
+   if(e.target!==modal)return
+   const r=modal.getBoundingClientRect()
+   if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)modal.close()
+ })
+ let swipe
+ modal.addEventListener('touchstart',e=>{swipe=e.touches.length===1?e.touches[0]:null},{passive:true})
+ modal.addEventListener('touchend',e=>{
+   if(!swipe)return
+   const dx=e.changedTouches[0].clientX-swipe.clientX,dy=e.changedTouches[0].clientY-swipe.clientY
+   swipe=null
+   if(Math.abs(dx)>52&&Math.abs(dx)>1.7*Math.abs(dy))show(current+(dx<0?1:-1))
+ },{passive:true})
+})()
 </script></body></html>
